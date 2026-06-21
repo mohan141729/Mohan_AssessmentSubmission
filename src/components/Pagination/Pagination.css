@@ -1,0 +1,20 @@
+.pagination {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.pagination button {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  color: #1e293b;
+  border-radius: 6px;
+  padding: 0.4rem 0.7rem;
+  font-size: 0.85rem;
+  transition: 0.2s ease;
+}
+
+.pagination__button--active {
+  background: #6366f1 !important;
+  color: #fff !important;
+  border-color: #6366f1 !important;
+}

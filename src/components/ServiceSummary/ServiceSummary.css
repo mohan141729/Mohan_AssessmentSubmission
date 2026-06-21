@@ -1,0 +1,40 @@
+.service-summary {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.service-summary__grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.service-summary__item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 1rem 1.25rem;
+  background: #f8fafc;
+  border-radius: 8px;
+  flex: 1;
+  min-width: 150px;
+}
+
+.service-summary__item span {
+  color: #64748b;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+.service-summary__item strong {
+  font-size: 0.95rem;
+  color: #1e293b;
+}
+
+.service-summary__item:first-child strong {
+  color: #3b82f6; /* Blue for 'some service' */
+}
